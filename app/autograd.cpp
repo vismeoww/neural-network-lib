@@ -9,7 +9,6 @@
 //   * Every Op::backward must ACCUMULATE (+=) into its input gradients.
 
 #include <algorithm>
-#include <cassert>
 #include <cmath>
 #include <cstdio>
 #include <memory>
